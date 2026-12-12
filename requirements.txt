@@ -1,0 +1,14 @@
+# Packages used by the notebooks and the Streamlit web app
+streamlit
+streamlit-option-menu
+opencv-python
+numpy
+pillow
+matplotlib
+mediapipe
+tensorflow
+ultralytics
+gTTS
+pydub
+SpeechRecognition
+ipython

@@ -1,27 +1,24 @@
-# Image Processing and Segmentation with YOLO
+# Page detection with YOLOv8
 
-This script uses the YOLO object detection model to process and segment images. It removes the background from detected objects, resizes them, and displays the results. 
+`best.pt` is a YOLOv8 model trained to find the Braille page in a photo. The notebook crops the detected page, clears the background and resizes it to 750 x 750 for the next step.
 
-## Requirements
+## Files
 
-- Python 3.x
-- `PIL` (Python Imaging Library)
-- `opencv-python`
-- `numpy`
-- `ultralytics` (YOLO model)
-- `IPython`
+- `Page_Detection_YoloV8.ipynb`: runs the model on `test_img.jpg` and shows the cropped page
+- `Pagedetection.ipynb`: earlier contour-based approach (grayscale, blur, edges, perspective warp)
+- `mapper.py`: orders the four page corners for the perspective warp
+- `best.pt`: trained YOLOv8 weights
 
-You can install the necessary libraries using pip:
+## Main function
 
+`process_and_segment_image(image_path, model_path, standard_size=(750, 750))`
 
+- `image_path`: path to the photo
+- `model_path`: path to `best.pt`
+- `standard_size`: output size for each detected page
 
-## Function
-process_and_segment_image(image_path, model_path, standard_size=(750, 750))
-Processes an image using a YOLO model to detect objects, remove the background, resize, and display the segmented images.
+## Install
 
-## Parameters
-image_path (str): Path to the input image file.
-model_path (str): Path to the YOLO model file.
-standard_size (tuple): Size to which each segmented image will be resized (default is (750, 750)).
 ```bash
 pip install pillow opencv-python numpy ultralytics ipython
+```

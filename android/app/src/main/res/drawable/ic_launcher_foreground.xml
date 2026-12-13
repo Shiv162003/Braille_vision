@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A full 6-dot Braille cell (dots 1 to 6), drawn inside the adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M35,34 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M35,54 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M35,74 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M59,34 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M59,54 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_dot"
+        android:pathData="M59,74 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+</vector>

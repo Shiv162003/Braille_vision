@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Braille Vision</string>
+
+    <!-- Camera permission -->
+    <string name="permission_title">Camera needed</string>
+    <string name="permission_explanation">Braille Vision reads Braille through your phone\'s camera, so it needs permission to use the camera. Nothing leaves your phone. Tap Allow camera, or open the app settings and turn on Camera.</string>
+    <string name="permission_allow">Allow camera</string>
+    <string name="permission_allow_description">Allow camera. Asks again for permission to use the camera.</string>
+    <string name="permission_settings">Open settings</string>
+    <string name="permission_settings_description">Open settings. Opens this app\'s settings, where you can turn on the camera permission.</string>
+
+    <!-- Status messages -->
+    <string name="status_starting">Starting. Hold the phone about 20 centimetres above the Braille page.</string>
+    <string name="status_looking">Looking for Braille. Hold the phone still above the page.</string>
+    <string name="status_page_ready">Page ready: %1$d cells on %2$d lines.</string>
+    <string name="status_reading_page">Reading the page.</string>
+    <string name="status_rescan">Scanning the page again. Hold the phone still above the Braille.</string>
+    <string name="status_mode_explore">Explore mode. Put your finger on the Braille to hear each cell.</string>
+    <string name="status_mode_read">Read mode. The whole page is read aloud.</string>
+    <string name="status_nothing_to_repeat">Nothing to repeat yet. Put your finger on a Braille cell first.</string>
+    <string name="status_cell">Line %1$d, cell %2$d: %3$s</string>
+    <string name="status_off_cell">Your finger is not on a Braille cell.</string>
+    <string name="status_light_on">Light on.</string>
+    <string name="status_light_off">Light off.</string>
+    <string name="error_model_missing">The Braille dot model could not be loaded, so the app cannot read Braille yet. Install a build that includes the model file braille_dots.tflite.</string>
+    <string name="warning_no_finger_tracking">Finger tracking is not available on this phone. You can still use Read page.</string>
+
+    <!-- Screen -->
+    <string name="last_cell_label">Last cell</string>
+    <string name="last_cell_none">None yet</string>
+    <string name="debug_stats">%1$.0f frames a second, dots %2$d ms</string>
+
+    <!-- Buttons: short label and the longer description TalkBack reads -->
+    <string name="button_read_page">Read page</string>
+    <string name="button_read_page_description">Read page. Reads the whole Braille page aloud.</string>
+    <string name="button_repeat">Repeat</string>
+    <string name="button_repeat_description">Repeat. Says the last cell again, with its dots.</string>
+    <string name="button_rescan">Rescan</string>
+    <string name="button_rescan_description">Rescan. Forgets this page and scans it again.</string>
+    <string name="button_mode_explore">Mode: Explore</string>
+    <string name="button_mode_explore_description">Mode is Explore. Tap to switch to Read mode, which reads the whole page.</string>
+    <string name="button_mode_read">Mode: Read</string>
+    <string name="button_mode_read_description">Mode is Read. Tap to switch to Explore mode, where your finger chooses the cell.</string>
+    <string name="button_light_on">Light: on</string>
+    <string name="button_light_on_description">Light is on. Tap to turn the phone light off.</string>
+    <string name="button_light_off">Light: off</string>
+    <string name="button_light_off_description">Light is off. Tap to turn the phone light on, which helps in a dark room.</string>
+</resources>

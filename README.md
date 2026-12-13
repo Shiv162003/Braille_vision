@@ -91,6 +91,12 @@ streamlit run main.py
 
 The app asks for a camera URL. An Android phone running an IP webcam app works well, for example `http://<phone-ip>:8080/video`.
 
+## Android app
+
+The [`android`](android/README.md) folder has a phone app that does the same job fully on the phone. It finds Braille dots with its own small model, trained only on generated Braille pages ([`ml`](ml)), tracks the fingertip with MediaPipe, and speaks the letter under your finger. It uses only permissive licences (Apache, MIT and BSD), so it does not use YOLOv8; see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
+
+GitHub Actions builds an installable debug APK on every change: open the newest **Android POC** run in the Actions tab and download `braille-vision-debug-apk`. Measured accuracy, and what still fails, are in [`ml/RESULTS.md`](ml/RESULTS.md). It is a proof of concept and has not been tested on a phone yet.
+
 ## Built with
 
 Python, OpenCV, Ultralytics YOLOv8, MediaPipe, TensorFlow / Keras, gTTS, SpeechRecognition and Streamlit.

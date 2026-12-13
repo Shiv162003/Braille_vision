@@ -1,0 +1,12 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/core/.gradle/
+android/core/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/hand_landmarker.task
+.kotlin/
+# Python
+__pycache__/
+*.pyc
